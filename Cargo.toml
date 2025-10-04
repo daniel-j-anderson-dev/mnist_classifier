@@ -1,0 +1,7 @@
+[package]
+name = "mnist_classifier"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mnist_dataset = { git = "https://github.com/daniel-j-anderson-dev/mnist_dataset.git" }
